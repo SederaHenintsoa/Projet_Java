@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    left: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.conteneur{
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 1fr 5fr;
+    width: 100%;
+    height: 86vh;
+}
+.menu {
+    background: rgb(120, 125, 125);
+    width: 200px;
+    background-size: cover;
+}
+.menu .container .list{
+    position: relative;
+    left: -40px;
+}
+.menu .list{
+    width: 228px;
+    display: inline-flex;
+    align-content: space-between;
+    flex-direction: column;
+}
+.menu .list li{
+    position: relative;
+    display: flex;
+    padding: 5px 10px;
+    font-size: 1em;
+    background: rgb(120, 120, 120);
+    margin: 0.7px;
+    transition: 0.5s ease;
+}
+.menu .list li:hover{
+    background-color: #444; 
+    color: black;
+    border-radius: 8px;
+    font-size: 0.96em;
+}
+.menu .list li a:hover{
+    color: white;
+    
+}
+.menu .list li a{
+    display: flex;
+    text-decoration: none;
+    padding: 5px 10px;
+     color: #eee;
+}
+
+.display-box{
+    background: white;
+}
+.box-content{
+    /*margin-top: 80px;*/
+}
+.display-box .lien{
+    text-decoration: none;
+}
+.box-content {
+    display: flex;
+/*    background-color: aliceblue;*/
+    justify-content: space-evenly;
+    padding: 40px 40px;
+}
+
+.box{
+    background-color: white;
+    color: black;
+    width: 20vw;
+    height: 20vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 0px 0px 4px 1px black;
+    border-radius: 10px;
+    transition: 0.5s ease-out;
+}
+.box:hover{
+    background-color: #999;
+    color:white;
+    font-size: 1.08em;
+}
+
+.box i{
+    color: black;
+}
+.box i:hover{
+    color: white;
+}
+.box>*{
+    margin: 5px;
+}
+
+footer{
+    background-color: #0c0808;
+    height: 9.7vh;
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+}
+.end1 .info {
+    position: relative;
+    color: white;
+ }
+
+.end2 .apps {
+    font-size: 0.8em;
+    color: wheat;
+    font-style: italic;
+}

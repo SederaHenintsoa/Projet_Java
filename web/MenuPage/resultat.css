@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.box-conteneur{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+.box-child{
+    position: relative;
+    /*border: 1px solid black;*/
+    border-radius: 20px;
+    box-shadow: 0px 1px 2px -1px black;
+    padding: 10px 50px;
+    margin: 20px;
+    width: 30%;
+    height: 90vh;
+}
+

@@ -1,0 +1,16 @@
+# --- NetBeans spécifique ---
+/nbproject/private/
+/nbbuild/
+/dist/
+/build/
+.nb-gradle/
+# --- Java / Compilateur ---
+*.class
+*.jar
+*.war
+*.ear
+
+
+# --- Fichiers système ---
+.DS_Store
+Thumbs.db
